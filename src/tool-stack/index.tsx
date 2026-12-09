@@ -111,6 +111,7 @@ const RSTACK_DESC = {
 export type ToolStackGridCssVars = {
   '--rs-tool-stack-grid-bg'?: string;
   '--rs-tool-stack-grid-border-color'?: string;
+  '--rs-tool-stack-grid-max-width'?: string;
   '--rs-tool-stack-grid-radius'?: string;
   '--rs-tool-stack-grid-desc-color'?: string;
 };

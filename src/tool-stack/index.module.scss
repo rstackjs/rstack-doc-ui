@@ -22,6 +22,7 @@
 
   box-sizing: border-box;
   width: 100%;
+  max-width: var(--rs-tool-stack-grid-max-width, none);
   display: grid;
   grid-template-columns: minmax(0, 1fr);
   gap: 1px;
@@ -46,7 +47,7 @@
 }
 
 .sectionGrid {
-  max-width: 1152px;
+  max-width: var(--rs-tool-stack-grid-max-width, 1152px);
   margin-inline: auto;
 }
 

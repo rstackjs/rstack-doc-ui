@@ -88,7 +88,7 @@
     flex-direction: column;
     width: 100%;
 
-    max-width: 1296px;
+    max-width: var(--rs-section-content-max-width, 1296px);
   }
 }
 

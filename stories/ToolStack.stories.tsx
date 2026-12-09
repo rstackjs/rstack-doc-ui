@@ -12,11 +12,7 @@ export const ToolStackStory = () => (
     <h2>中文</h2>
     <div style={{ margin: 20 }}>
       <div style={{ maxWidth: 1296 }}>
-        <ToolStack
-          lang="zh"
-          current="rstest"
-          style={{ '--rs-tool-stack-grid-max-width': '100%' }}
-        />
+        <ToolStack lang="zh" current="rstest" />
       </div>
     </div>
   </>

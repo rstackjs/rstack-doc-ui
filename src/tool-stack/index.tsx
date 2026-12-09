@@ -50,8 +50,8 @@ const RSTACK_TOOLS: RstackTool[] = [
   {
     name: 'Rslib',
     slug: 'rslib',
-    en: 'An Rsbuild-based library development tool for creating libraries and UI components',
-    zh: '基于 Rsbuild 的库开发工具，以简单的方式创建 JavaScript 库和 UI 组件库',
+    en: 'An Rsbuild-based development tool that makes it easy to create JavaScript libraries',
+    zh: '基于 Rsbuild 的库开发工具，以简单的方式创建 JavaScript 库',
     logo: 'https://assets.rspack.rs/rslib/rslib-logo.svg',
     url: 'https://rslib.rs',
     domain: 'rslib.rs',

@@ -178,41 +178,41 @@
 // Mascot colors: the hair bolt, the cape, the wizard hat, the feather, the
 // coat, the lint roller, the claw.
 .tool[data-tool='rspack'] {
-  --tool-accent: #f2b53d;
+  --tool-accent: var(--rs-tool-stack-grid-accent-rspack, #f2b53d);
 }
 
 .tool[data-tool='rsbuild'] {
-  --tool-accent: #f27b4a;
+  --tool-accent: var(--rs-tool-stack-grid-accent-rsbuild, #f27b4a);
 }
 
 .tool[data-tool='rslib'] {
-  --tool-accent: #9271d9;
+  --tool-accent: var(--rs-tool-stack-grid-accent-rslib, #9271d9);
 }
 
 .tool[data-tool='rspress'] {
-  --tool-accent: #4a9eff;
+  --tool-accent: var(--rs-tool-stack-grid-accent-rspress, #4a9eff);
 }
 
 // White only works as an accent on the dark surface; on white it would vanish,
 // so the light theme uses the coat's shadow tone instead.
 .tool[data-tool='rsdoctor'] {
-  --tool-accent: #9aa2ae;
+  --tool-accent: var(--rs-tool-stack-grid-accent-rsdoctor, #9aa2ae);
 }
 
 :global(html.dark) .tool[data-tool='rsdoctor'] {
-  --tool-accent: #ffffff;
+  --tool-accent: var(--rs-tool-stack-grid-accent-rsdoctor, #ffffff);
 }
 
 .tool[data-tool='rslint'] {
-  --tool-accent: #1371f1;
+  --tool-accent: var(--rs-tool-stack-grid-accent-rslint, #1371f1);
 }
 
 .tool[data-tool='rstest'] {
-  --tool-accent: #31a281;
+  --tool-accent: var(--rs-tool-stack-grid-accent-rstest, #31a281);
 }
 
 .tool[data-tool='rstack-cli'] {
-  --tool-accent: #f17453;
+  --tool-accent: var(--rs-tool-stack-grid-accent-rstack-cli, #f17453);
 
   .logo {
     transform: scale(0.76);
